@@ -60,13 +60,16 @@ More detail on each is on my [portfolio website](https://hassan6237.github.io/pr
 <img src="https://img.shields.io/badge/BeautifulSoup-13212F?style=flat-square" alt="BeautifulSoup"/>
 <img src="https://img.shields.io/badge/SQLite-13212F?style=flat-square&logo=sqlite&logoColor=6CC495" alt="SQLite"/>
 <img src="https://img.shields.io/badge/MySQL-13212F?style=flat-square&logo=mysql&logoColor=6CC495" alt="MySQL"/>
+<img src="https://img.shields.io/badge/PostgreSQL-13212F?style=flat-square&logo=postgresql&logoColor=6CC495" alt="PostgreSQL"/>
 <img src="https://img.shields.io/badge/REST%20APIs-13212F?style=flat-square&logo=openapiinitiative&logoColor=6CC495" alt="REST APIs"/>
 <img src="https://img.shields.io/badge/Raspberry%20Pi-13212F?style=flat-square&logo=raspberrypi&logoColor=6CC495" alt="Raspberry Pi"/>
 <img src="https://img.shields.io/badge/Twilio-13212F?style=flat-square&logo=twilio&logoColor=6CC495" alt="Twilio"/>
 <img src="https://img.shields.io/badge/Git-13212F?style=flat-square&logo=git&logoColor=6CC495" alt="Git"/>
 <img src="https://img.shields.io/badge/VS%20Code-13212F?style=flat-square&logo=visualstudiocode&logoColor=6CC495" alt="VS Code"/>
+<img src="https://img.shields.io/badge/PyCharm-13212F?style=flat-square&logo=pycharm&logoColor=6CC495" alt="PyCharm"/>
+<img src="https://img.shields.io/badge/IntelliJ%20IDEA-13212F?style=flat-square&logo=intellijidea&logoColor=6CC495" alt="IntelliJ IDEA"/>
 
-**AI tools:** Claude Code · Claude · GitHub Copilot · Google AI Studio
+**AI tools:** Claude Code · Claude · GitHub Copilot · ChatGPT · Google AI Studio
 
 **Ways of working:** full software lifecycle · Agile · data validation pipelines · data modelling (ER diagrams) · secure authentication and GDPR basics
 
