@@ -1,20 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Hassan Ali. Working software. Shipped fast.">
-  <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#172c42"/><stop offset="1" stop-color="#0b1520"/></linearGradient>
-    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f1d2b" stop-opacity="0.95"/><stop offset="0.45" stop-color="#0f1d2b" stop-opacity="0.55"/><stop offset="0.7" stop-color="#0f1d2b" stop-opacity="0"/></linearGradient>
-    <radialGradient id="glow" cx="0.72" cy="1" r="0.6"><stop offset="0" stop-color="#d6a84b" stop-opacity="0.18"/><stop offset="1" stop-color="#d6a84b" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="1200" height="300" fill="url(#sky)"/>
-  <rect width="1200" height="300" fill="url(#glow)"/>
-  <g transform="translate(-200 70)">
-    <g fill="#16283a"><path d="M1057.0 260V45L1080 19L1103.0 45V260Z"/><path d="M1133.0 260V80L1150 54L1167.0 80V260Z"/><path d="M995.0 260V90L1010 64L1025.0 90V260Z"/><path d="M310.0 260V110L330 84L350.0 110V260Z"/><path d="M0 260L0 181L16 181L16 165L33 172L33 181L50 181L50 126L73 126L76 96L79 126L103 126L103 196L121 196L124 169L127 196L146 196L146 170L160 170L163 143L166 170L180 170L180 128L193 128L196 107L199 128L213 128L213 120L236 120L236 103L259 106L259 120L283 120L283 172L296 172L299 154L302 172L316 172L316 147L337 147L340 130L343 147L364 147L364 161L430 161L430 126L442 126L442 117L454 110L454 126L466 126L466 128L480 128L483 108L486 128L500 128L500 113L561 113L561 126L620 126L620 177L635 177L635 160L650 165L650 177L665 177L665 137L728 137L728 123L744 123L744 109L760 113L760 123L776 123L776 181L827 181L827 129L861 129L861 157L911 157L911 142L941 142L944 126L947 142L978 142L978 140L993 140L993 128L1009 122L1009 140L1025 140L1025 113L1047 113L1047 99L1069 95L1069 113L1091 113L1091 198L1143 198L1143 186L1166 186L1166 174L1189 176L1189 186L1212 186L1212 150L1257 150L1257 179L1292 179L1292 145L1304 145L1304 131L1317 132L1317 145L1330 145L1330 171L1348 171L1348 160L1366 153L1366 171L1384 171L1384 199L1428 199L1428 164L1448 164L1451 137L1454 164L1474 164L1474 153L1538 153L1538 112L1576 112L1576 142L1609 142L1600 260Z"/></g>
-    <path fill="#101f2e" d="M0 260L0 190L30 190L30 172L60 176L60 190L90 190L90 216L110 216L113 196L116 216L137 216L137 220L233 220L233 240L286 240L286 237L326 237L329 217L332 237L372 237L372 221L460 221L460 180L546 180L546 179L579 179L579 170L612 166L612 179L645 179L645 179L669 179L669 171L693 168L693 179L718 179L718 194L825 194L825 173L868 173L868 207L919 207L919 212L1004 212L1004 212L1086 212L1086 210L1150 210L1150 215L1219 215L1219 237L1262 237L1262 196L1326 196L1326 194L1354 194L1354 179L1382 183L1382 194L1410 194L1410 214L1493 214L1493 179L1533 179L1533 225L1583 225L1583 179L1648 179L1600 260Z"/>
-  </g>
-  <rect width="1200" height="300" fill="url(#fade)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Hassan Ali. Computer Science, University of Kent.">
+  <rect width="1200" height="240" fill="#0f1c29"/>
+  <rect y="239" width="1200" height="1" fill="#22344a"/>
   <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
-    <text x="64" y="92" fill="#6cc495" font-size="15" font-weight="700" letter-spacing="3.5">SOFTWARE · DATA · AI AUTOMATION</text>
-    <text x="62" y="152" fill="#f2f5f8" font-size="56" font-weight="700" letter-spacing="-1.5">Hassan Ali</text>
-    <rect x="64" y="172" width="56" height="3" rx="1.5" fill="#3fae6f"/>
-    <text x="64" y="212" fill="#d6a84b" font-size="26" font-style="italic" font-weight="600">Working software. Shipped fast.</text>
+    <text x="64" y="88" fill="#6cc495" font-size="15" font-weight="700" letter-spacing="3.5">COMPUTER SCIENCE · UNIVERSITY OF KENT</text>
+    <text x="61" y="150" fill="#f2f5f8" font-size="60" font-weight="700" letter-spacing="-1.5">Hassan Ali</text>
+    <rect x="64" y="174" width="56" height="3" rx="1.5" fill="#3fae6f"/>
   </g>
 </svg>

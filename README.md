@@ -1,12 +1,11 @@
-<p align="center"><a href="https://hassan6237.github.io"><img src="assets/banner.svg" alt="Hassan Ali. Software, data and AI automation. Working software. Shipped fast." width="100%"/></a></p>
+<p align="center"><a href="https://hassan6237.github.io"><img src="assets/banner.svg" alt="Hassan Ali. Computer Science, University of Kent." width="100%"/></a></p>
 
 <p align="center">
   <a href="https://hassan6237.github.io"><b>🌐 View my portfolio website: hassan6237.github.io</b></a>
 </p>
 
 <p align="center">
-  <b>Computer Science student and software developer: Python, data and AI automation</b><br/>
-  I build working software fast and ship it to real users.
+  <b>Computer Science student and software developer: Python, data and AI automation</b>
 </p>
 
 <p align="center">
