@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Hassan Ali. Computer Science, University of Kent.">
+  <rect width="1200" height="240" fill="#f0f9ff"/>
+  <rect y="239" width="1200" height="1" fill="#d6e6f2"/>
+  <g font-family="Space Grotesk, Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="64" y="88" fill="#0369a1" font-size="15" font-weight="700" letter-spacing="3.5">COMPUTER SCIENCE · UNIVERSITY OF KENT</text>
+    <text x="61" y="150" fill="#0f172a" font-size="60" font-weight="700" letter-spacing="-1.5">Hassan Ali</text>
+    <rect x="64" y="174" width="56" height="3" rx="1.5" fill="#0ea5e9"/>
+  </g>
+</svg>

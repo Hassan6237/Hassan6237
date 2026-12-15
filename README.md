@@ -1,4 +1,4 @@
-<p align="center"><a href="https://hassan6237.github.io"><img src="assets/banner.svg" alt="Hassan Ali. Computer Science, University of Kent." width="100%"/></a></p>
+<p align="center"><a href="https://hassan6237.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg"><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner-light.svg" alt="Hassan Ali. Computer Science, University of Kent." width="100%"/></picture></a></p>
 
 <p align="center">
   <a href="https://hassan6237.github.io"><b>🌐 View my portfolio website: hassan6237.github.io</b></a>
@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://hassan6237.github.io/"><img src="https://img.shields.io/badge/Portfolio-hassan6237.github.io-2A8152?style=flat-square&labelColor=0B1520" alt="Portfolio website"/></a>
-  <a href="https://www.linkedin.com/in/hassan623"><img src="https://img.shields.io/badge/LinkedIn-hassan623-2A8152?style=flat-square&logo=linkedin&logoColor=white&labelColor=0B1520" alt="LinkedIn"/></a>
-  <img src="https://img.shields.io/badge/Open%20to%20work-D6A84B?style=flat-square&labelColor=0B1520" alt="Open to work"/>
-  <img src="https://img.shields.io/badge/Based%20in-UK%20·%20open%20to%20relocate-13212F?style=flat-square&labelColor=0B1520" alt="Based in the UK, open to relocate"/>
+  <a href="https://hassan6237.github.io/"><img src="https://img.shields.io/badge/Portfolio-hassan6237.github.io-0369A1?style=flat-square&labelColor=0F172A" alt="Portfolio website"/></a>
+  <a href="https://www.linkedin.com/in/hassan623"><img src="https://img.shields.io/badge/LinkedIn-hassan623-0369A1?style=flat-square&logo=linkedin&logoColor=white&labelColor=0F172A" alt="LinkedIn"/></a>
+  <img src="https://img.shields.io/badge/Open%20to%20work-BAE6FD?style=flat-square&labelColor=0F172A" alt="Open to work"/>
+  <img src="https://img.shields.io/badge/Based%20in-UK%20·%20open%20to%20relocate-1E293B?style=flat-square&labelColor=0F172A" alt="Based in the UK, open to relocate"/>
 </p>
 
 ---
@@ -46,28 +46,28 @@ More detail on each is on my [portfolio website](https://hassan6237.github.io/pr
 ### Tech stack
 
 **Languages**<br/>
-<img src="https://img.shields.io/badge/Python-13212F?style=flat-square&logo=python&logoColor=6CC495" alt="Python"/>
-<img src="https://img.shields.io/badge/Java-13212F?style=flat-square&logo=openjdk&logoColor=6CC495" alt="Java"/>
-<img src="https://img.shields.io/badge/SQL-13212F?style=flat-square&logo=mysql&logoColor=6CC495" alt="SQL"/>
-<img src="https://img.shields.io/badge/JavaScript-13212F?style=flat-square&logo=javascript&logoColor=6CC495" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/HTML5-13212F?style=flat-square&logo=html5&logoColor=6CC495" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-13212F?style=flat-square&logo=css3&logoColor=6CC495" alt="CSS3"/>
+<img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8" alt="Python"/>
+<img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=38BDF8" alt="Java"/>
+<img src="https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="SQL"/>
+<img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=38BDF8" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=38BDF8" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=38BDF8" alt="CSS3"/>
 
 **Frameworks, data and tools**<br/>
-<img src="https://img.shields.io/badge/Flask-13212F?style=flat-square&logo=flask&logoColor=6CC495" alt="Flask"/>
-<img src="https://img.shields.io/badge/pandas-13212F?style=flat-square&logo=pandas&logoColor=6CC495" alt="pandas"/>
-<img src="https://img.shields.io/badge/NumPy-13212F?style=flat-square&logo=numpy&logoColor=6CC495" alt="NumPy"/>
-<img src="https://img.shields.io/badge/BeautifulSoup-13212F?style=flat-square" alt="BeautifulSoup"/>
-<img src="https://img.shields.io/badge/SQLite-13212F?style=flat-square&logo=sqlite&logoColor=6CC495" alt="SQLite"/>
-<img src="https://img.shields.io/badge/MySQL-13212F?style=flat-square&logo=mysql&logoColor=6CC495" alt="MySQL"/>
-<img src="https://img.shields.io/badge/PostgreSQL-13212F?style=flat-square&logo=postgresql&logoColor=6CC495" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/REST%20APIs-13212F?style=flat-square&logo=openapiinitiative&logoColor=6CC495" alt="REST APIs"/>
-<img src="https://img.shields.io/badge/Raspberry%20Pi-13212F?style=flat-square&logo=raspberrypi&logoColor=6CC495" alt="Raspberry Pi"/>
-<img src="https://img.shields.io/badge/Twilio-13212F?style=flat-square&logo=twilio&logoColor=6CC495" alt="Twilio"/>
-<img src="https://img.shields.io/badge/Git-13212F?style=flat-square&logo=git&logoColor=6CC495" alt="Git"/>
-<img src="https://img.shields.io/badge/VS%20Code-13212F?style=flat-square&logo=visualstudiocode&logoColor=6CC495" alt="VS Code"/>
-<img src="https://img.shields.io/badge/PyCharm-13212F?style=flat-square&logo=pycharm&logoColor=6CC495" alt="PyCharm"/>
-<img src="https://img.shields.io/badge/IntelliJ%20IDEA-13212F?style=flat-square&logo=intellijidea&logoColor=6CC495" alt="IntelliJ IDEA"/>
+<img src="https://img.shields.io/badge/Flask-0F172A?style=flat-square&logo=flask&logoColor=38BDF8" alt="Flask"/>
+<img src="https://img.shields.io/badge/pandas-0F172A?style=flat-square&logo=pandas&logoColor=38BDF8" alt="pandas"/>
+<img src="https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=38BDF8" alt="NumPy"/>
+<img src="https://img.shields.io/badge/BeautifulSoup-0F172A?style=flat-square" alt="BeautifulSoup"/>
+<img src="https://img.shields.io/badge/SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=38BDF8" alt="SQLite"/>
+<img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL"/>
+<img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/REST%20APIs-0F172A?style=flat-square&logo=openapiinitiative&logoColor=38BDF8" alt="REST APIs"/>
+<img src="https://img.shields.io/badge/Raspberry%20Pi-0F172A?style=flat-square&logo=raspberrypi&logoColor=38BDF8" alt="Raspberry Pi"/>
+<img src="https://img.shields.io/badge/Twilio-0F172A?style=flat-square&logo=twilio&logoColor=38BDF8" alt="Twilio"/>
+<img src="https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=38BDF8" alt="Git"/>
+<img src="https://img.shields.io/badge/VS%20Code-0F172A?style=flat-square&logo=visualstudiocode&logoColor=38BDF8" alt="VS Code"/>
+<img src="https://img.shields.io/badge/PyCharm-0F172A?style=flat-square&logo=pycharm&logoColor=38BDF8" alt="PyCharm"/>
+<img src="https://img.shields.io/badge/IntelliJ%20IDEA-0F172A?style=flat-square&logo=intellijidea&logoColor=38BDF8" alt="IntelliJ IDEA"/>
 
 **AI tools:** Claude Code · Claude · GitHub Copilot · ChatGPT · Google AI Studio
 
